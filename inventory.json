@@ -1,7 +1,7 @@
 {
   "dealership": "Mcl Motor Cars 2010 Aston Martin Land Rover Jaguar Bentley Vancouver",
-  "generated_at": "2026-12-10T15:26:44",
-  "vehicle_count": 1265,
+  "generated_at": "2026-12-11T01:47:44",
+  "vehicle_count": 1263,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
@@ -6165,7 +6165,7 @@
     {
       "name": "Defender 110 X-Dynamic SE2026",
       "vin": "SALE27EU0T2669150",
-      "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/38efaf34b582.html",
+      "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/e4ac7c059363.html",
       "condition": "new"
     },
     {
@@ -6616,6 +6616,12 @@
       "name": "Defender 110 S2027",
       "vin": "SALEJ7FU3V2690370",
       "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/78148dcb616e.html",
+      "condition": "new"
+    },
+    {
+      "name": "Defender 110 S2027",
+      "vin": "SALEJ7FU1V2713029",
+      "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/ebbd12019a71.html",
       "condition": "new"
     },
     {
@@ -7238,12 +7244,6 @@
     },
     {
       "name": "Range Rover Sport Mild Hybrid Dynamic SE2027",
-      "vin": "SAL1L9FU3VA695112",
-      "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/e6d2e60113da.html",
-      "condition": "new"
-    },
-    {
-      "name": "Range Rover Sport Mild Hybrid Dynamic SE2027",
       "vin": "SAL1L9E9XVA698537",
       "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/3c905d170d07.html",
       "condition": "new"
@@ -7376,12 +7376,6 @@
     },
     {
       "name": "Range Rover Sport S2026",
-      "vin": "SAL1J9EU7TA652073",
-      "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/61cc6aa2f939.html",
-      "condition": "new"
-    },
-    {
-      "name": "Range Rover Sport S2026",
       "vin": "SAL1J9EU3TA649624",
       "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/6b574ab5aee1.html",
       "condition": "new"
@@ -7408,12 +7402,6 @@
       "name": "Range Rover Sport S2026",
       "vin": "SAL1J9EU6TA656101",
       "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/3ec84f629df0.html",
-      "condition": "new"
-    },
-    {
-      "name": "Range Rover Sport S2026",
-      "vin": "SAL1J9EU9TA655881",
-      "url": "https://willyml1979-dotcom.github.io/mcl-motor-cars-2010-aston-martin-land-rover-jaguar-bentley-vancouver-mirror/new/51f78afe8650.html",
       "condition": "new"
     },
     {
